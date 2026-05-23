@@ -1,0 +1,15 @@
+
+openai
+pinecone
+streamlit
+fastapi
+uvicorn
+sentence-transformers
+pymupdf
+python-docx
+pytesseract
+pillow
+faiss-cpu
+langchain
+langchain-community
+tiktoken
